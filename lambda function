@@ -1,0 +1,293 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "1c1f2eaf-1670-43df-b6ec-98b8b9cc6553",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "575\n",
+      "1675\n"
+     ]
+    }
+   ],
+   "source": [
+    "x= lambda a:a*25\n",
+    "print(x(23))\n",
+    "print(x(67))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "859fe8bf-fef8-4ffe-8123-f74127f8581f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "70\n",
+      "92\n"
+     ]
+    }
+   ],
+   "source": [
+    "x= lambda b:b+25\n",
+    "print(x(45))\n",
+    "print(x(67))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "20979080-a1a2-45ef-8fe4-095348ab4efc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "-21\n",
+      "11\n"
+     ]
+    }
+   ],
+   "source": [
+    "x= lambda c:c-56\n",
+    "print(x(35))\n",
+    "print(x(67))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "2148d140-2802-4eab-bc66-1582887fe22f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "10\n",
+      "72\n"
+     ]
+    }
+   ],
+   "source": [
+    "x= lambda a,b: a*b\n",
+    "print(x(2,5))\n",
+    "print(x(8,9))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "6e397b91-71be-443a-8f56-b5e4b81bc31e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "64\n",
+      "1156\n"
+     ]
+    }
+   ],
+   "source": [
+    "x= lambda a:a**2\n",
+    "print(x(8))\n",
+    "print(x(34))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "dcd17acb-6174-41e4-9357-e42b6da1d275",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "False\n",
+      "True\n"
+     ]
+    }
+   ],
+   "source": [
+    "x= lambda n:n%2 == 0\n",
+    "print(x(45))\n",
+    "print(x(22))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "1c5e27d7-d72a-4be5-9fdc-537d037c656a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "144\n"
+     ]
+    }
+   ],
+   "source": [
+    "x= lambda a,b,c:a*b*c\n",
+    "print(x(3,6,8))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "e1c47035-558b-4828-9e47-36ac1ab844c5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[2, 4, 6, 8, 10, 12, 14, 16]\n",
+      "[1, 4, 9, 16, 25, 36, 49, 64]\n",
+      "[False, True, False, True, False, True, False, True]\n",
+      "[2, 4, 6, 8]\n",
+      "[1, 3, 5, 7]\n"
+     ]
+    }
+   ],
+   "source": [
+    "num = [1,2,3,4,5,6,7,8]\n",
+    "x= list(map(lambda x:x*2, num))\n",
+    "y= list(map(lambda x:x**2, num))\n",
+    "z= list(map(lambda x:x%2 == 0, num))\n",
+    "a= list(filter(lambda x:x%2 == 0, num))\n",
+    "b= list (filter(lambda x:x%2!=0, num))\n",
+    "print(x)\n",
+    "print (y)\n",
+    "print(z)\n",
+    "print (a)\n",
+    "print (b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 28,
+   "id": "7fe77037-9872-4683-a85f-dad792e65a99",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[5, 10, 20, 45, 65, 75, 80, 90]\n",
+      "[True, True, True, False, False, False, True, True, True, True, True]\n"
+     ]
+    }
+   ],
+   "source": [
+    "num = [ 5,10,20,46,58,69,45,65,75,80,90]\n",
+    "a= list(filter(lambda x:x%5 == 0, num))\n",
+    "b= list(map(lambda x:x%5 == 0, num))\n",
+    "print(a)\n",
+    "print(b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 34,
+   "id": "627e2e54-02ce-4257-ad7a-b0c27adb51dc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[('rutvi', 20), ('ruhi', 25), ('eva', 35)]\n"
+     ]
+    }
+   ],
+   "source": [
+    "students = [(\"ruhi\",25),(\"eva\", 35),(\"rutvi\",20)]\n",
+    "sorted_students = sorted(students, key= lambda x:x[1])\n",
+    "print(sorted_students)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 38,
+   "id": "6004bae5-8eb2-43d7-994b-8f4bff3a73b9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[('maths', 3), ('chemistry', 5), ('physics', 8)]\n"
+     ]
+    }
+   ],
+   "source": [
+    "list =[(\"physics\",8),(\"chemistry\",5),(\"maths\",3)]\n",
+    "x= sorted (list, key= lambda x:x[1])\n",
+    "print (x)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 42,
+   "id": "cba32fe7-39f5-479c-88ae-d4070f234720",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[('bmw', 4), ('creta', 4), ('audi', 5), ('mercedes', 7)]\n"
+     ]
+    }
+   ],
+   "source": [
+    "cars= [(\"bmw\",4),(\"audi\",5),(\"mercedes\",7),(\"creta\",4)]\n",
+    "x= sorted (cars, key= lambda x:x[1])\n",
+    "print(x)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b61644dc-0b5d-43ed-95dc-da1b900bb628",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
